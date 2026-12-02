@@ -10,14 +10,14 @@
       "where": { "fr": "France (hybride)", "en": "France (hybrid)" },
       "bullets": {
         "fr": [
-          "Analyse d’obsolescence pour environnement nucléaire",
-          "Sniffer multi-protocoles (CAN, Modbus, Ethernet)",
-          "Bancs de test TGV (SNCF) – programmes et interfaces"
+          "Développement de moyens de test pour équipements ferroviaires (SNCF)",
+          "Analyse de cartes et modules, solutions de test industrialisables",
+          "Également : obsolescence de composants, sniffer multiprotocole (CAN, Modbus, Ethernet)"
         ],
         "en": [
-          "Obsolescence analysis for nuclear environments",
-          "Multi-protocol sniffer (CAN, Modbus, Ethernet)",
-          "TGV test benches (SNCF) – programs & interfaces"
+          "Test equipment development for railway systems (SNCF)",
+          "Board and module analysis, industrial test solutions",
+          "Also: component obsolescence analysis, multi-protocol sniffer (CAN, Modbus, Ethernet)"
         ]
       }
     },
@@ -197,7 +197,7 @@
       "type": "edu",
       "slug": "sti2d-itec",
       "sort": "2014-09",
-      "period": "2014 – 2016",
+      "period": "2014 – 2017",
       "role": { "fr": "BAC STI2D — ITEC", "en": "STI2D — ITEC (High School)" },
       "org": "Lycée Ozanam",
       "where": { "fr": "Lille, FR", "en": "Lille, FR" }

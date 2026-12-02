@@ -1,31 +1,38 @@
 {
   "languages": [
-    { "fr": "C (embarqué)", "en": "C (embedded)", "href": "https://en.cppreference.com/w/c" },
+    { "fr": "C / C++ (embarqué)", "en": "C / C++ (embedded)", "href": "https://en.cppreference.com/w/c" },
     { "fr": "Python", "en": "Python", "href": "https://docs.python.org/3/" },
+    { "fr": "HTBasic (bancs de test GPIB)", "en": "HTBasic (GPIB test benches)" },
     { "fr": "HTML", "en": "HTML", "href": "https://developer.mozilla.org/" }
   ],
-"tools": [
+  "tools": [
     { "fr": "LabVIEW", "en": "LabVIEW", "href": "https://www.ni.com/fr-fr/shop/labview.html" },
     { "fr": "NI TestStand", "en": "NI TestStand", "href": "https://www.ni.com/fr-fr/shop/teststand.html" },
     { "fr": "SEE Electrical", "en": "SEE Electrical", "href": "https://www.ige-xao.com/en/us/see-electrical/" },
+    { "fr": "Unity Pro", "en": "Unity Pro" },
     { "fr": "KiCad (PCB)", "en": "KiCad (PCB)", "href": "https://www.kicad.org/" },
+    { "fr": "LTspice (simulation)", "en": "LTspice (simulation)" },
     { "fr": "SolidWorks (CAO)", "en": "SolidWorks (CAD)", "href": "https://www.solidworks.com/fr" }
   ],
- "domains": {
+  "domains": {
     "fr": [
       { "fr": "Systèmes électroniques", "en": "Electronic systems", "href": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_%C3%A9lectronique" },
       { "fr": "Bancs de test & validation", "en": "Test benches & validation", "href": "https://fr.wikipedia.org/wiki/Banc_d%27essai" },
-	  { "fr": "Conception PCB & prototypage", "en": "PCB design & prototyping", "href": "https://fr.wikipedia.org/wiki/Circuit_imprim%C3%A9" },
+      { "fr": "Maintenance & diagnostic", "en": "Maintenance & diagnostics" },
+      { "fr": "Automatisme (automates)", "en": "Automation (PLC)" },
+      { "fr": "Conception PCB & prototypage", "en": "PCB design & prototyping", "href": "https://fr.wikipedia.org/wiki/Circuit_imprim%C3%A9" },
       { "fr": "CAO mécanique (bases)", "en": "Mechanical CAD (basics)", "href": "https://fr.wikipedia.org/wiki/Conception_assist%C3%A9e_par_ordinateur" }
     ],
     "en": [
       { "fr": "Systèmes électroniques", "en": "Electronic systems", "href": "https://en.wikipedia.org/wiki/Electronic_system" },
       { "fr": "Bancs de test & validation", "en": "Test benches & validation", "href": "https://en.wikipedia.org/wiki/Test_bench" },
-	  { "fr": "Conception PCB & prototypage", "en": "PCB design & prototyping", "href": "https://en.wikipedia.org/wiki/Printed_circuit_board" },
+      { "fr": "Maintenance & diagnostic", "en": "Maintenance & diagnostics" },
+      { "fr": "Automatisme (automates)", "en": "Automation (PLC)" },
+      { "fr": "Conception PCB & prototypage", "en": "PCB design & prototyping", "href": "https://en.wikipedia.org/wiki/Printed_circuit_board" },
       { "fr": "CAO mécanique (bases)", "en": "Mechanical CAD (basics)", "href": "https://en.wikipedia.org/wiki/Computer-aided_design" }
     ]
   },
   "certifications": [
-    { "fr": "Habilitation électrique (B2V/H0v)", "en": "Electrical clearance (B2V/H0v)", "href": "https://www.cnfce.com/faq/habilitation-electrique/definition-habilitation-electrique" }
+    { "fr": "Habilitations électriques : B2V Essai, BE Essai / Mesurage / Vérification, BR, BC", "en": "Electrical clearances: B2V Test, BE Test / Measurement / Verification, BR, BC", "href": "https://www.cnfce.com/faq/habilitation-electrique/definition-habilitation-electrique" }
   ]
 }
