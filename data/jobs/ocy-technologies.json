@@ -1,6 +1,6 @@
 {
   "slug": "ocy-technologies",
-  "period": "2022 – Présent",
+  "period": "Jan 2024 – Présent",
   "role": {
     "fr": "Consultant Ingénierie & Tests — Systèmes ferroviaires",
     "en": "Engineering & Test Consultant — Railway Systems"
@@ -9,28 +9,34 @@
   "where": { "fr": "France (hybride, missions nationales)", "en": "France (hybrid, national assignments)" },
 
   "summary": {
-    "fr": "Ingénieur technicien au sein d’OCY Technologies, filiale du groupe IKOS Consulting. Conception et mise au point de bancs de tests et de solutions logicielles pour la validation de systèmes électroniques embarqués ferroviaires. Développement d’outils Python/C, automatisation de séquences TestStand, intégration bus CAN et RS485, et création d’interfaces web embarquées.",
-    "en": "Engineer at OCY Technologies (IKOS Group). Involved in design and development of test benches and software tools for validation of embedded electronic railway systems. Developed Python/C tools, automated TestStand sequences, integrated CAN and RS485 buses, and built embedded web interfaces."
+    "fr": "Technicien au sein d’OCY Technologies, filiale du groupe IKOS Consulting. Développement de moyens de test pour les équipements ferroviaires de la SNCF : analyse de cartes et de modules électroniques et recherche de solutions pour les tester de façon industrielle. Développement d’outils Python/C, automatisation de séquences TestStand, intégration bus CAN et RS485, et création d’interfaces web embarquées.",
+    "en": "Technician at OCY Technologies (IKOS Group). Developing test equipment for SNCF railway equipment: analysing electronic boards and modules and finding solutions to test them industrially. Developed Python/C tools, automated TestStand sequences, integrated CAN and RS485 buses, and built embedded web interfaces."
   },
 
   "missions": {
     "fr": [
+      "Développement de moyens de test pour les équipements ferroviaires de la SNCF (programmes, interfaces, documentation technique).",
+      "Analyse de cartes et de modules électroniques et recherche de solutions pour les tester de façon industrielle.",
       "Conception, intégration et maintenance de bancs de tests électroniques.",
       "Développement d’outils de test et scripts Python/C pour l’analyse des trames CAN/RS485.",
       "Automatisation de séquences de validation (TestStand, LabVIEW, scripts CLI).",
       "Développement d’un mini serveur web embarqué (Ethernet W5500) pour visualisation de trames.",
       "Création d’interfaces de diagnostic et tableaux de bord en HTML/JS.",
       "Rédaction de documentations techniques, procédures qualité et rapports de test.",
-      "Support atelier : diagnostic matériel, câblage, mise en service."
+      "Support atelier : diagnostic matériel, câblage, mise en service.",
+      "Analyse de l’obsolescence de composants électroniques sur des cartes d’équipements industriels."
     ],
     "en": [
+      "Development of test equipment for SNCF railway equipment (programs, interfaces, technical documentation).",
+      "Analysis of electronic boards and modules and search for solutions to test them industrially.",
       "Design, integration and maintenance of electronic test benches.",
       "Development of Python/C tools for CAN/RS485 frame analysis.",
       "Automation of validation sequences (TestStand, LabVIEW, CLI scripts).",
       "Implementation of an embedded web server (Ethernet W5500) for real-time frame visualization.",
       "Creation of diagnostic interfaces and HTML/JS dashboards.",
       "Technical documentation, quality procedures, and test reporting.",
-      "Workshop support: hardware diagnostics, wiring, commissioning."
+      "Workshop support: hardware diagnostics, wiring, commissioning.",
+      "Obsolescence analysis of electronic components on industrial equipment boards."
     ]
   },
 
